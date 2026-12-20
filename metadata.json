@@ -1,0 +1,11 @@
+{
+  "name": "Remix CivicResolve",
+  "description": "Evidence-driven civic complaint resolution platform with dual Citizen and Admin portals, Google Maps satellite verification, AI voice intake, privacy redaction, fraud detection, and 5-day SLA accountability.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
